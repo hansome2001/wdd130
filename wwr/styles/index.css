@@ -10,38 +10,46 @@
  padding: 20px;
 }
 
-/* header section*/
+/* Header */
+
 header {
- max-width: 1120px;
- margin: 0 auto;
- display: grid;
- grid-template-columns: 200px 1fr;
- align-items: center;
- padding: 15px;
+   max-width: 1120px;
+   margin: 0 auto;
+   display: grid;
+   grid-template-columns: 200px 1fr;
+   align-items: center;
+   padding: 15px;
 }
 
 header img {
- width: 125px;
- height: auto;
+   width: 125px;
+   height: auto;
 }
 
 nav ul {
- display: flex;
- justify-content: space-around;
- align-items: center;
- list-style: none;
- padding: 0;
+   display: flex;
+   justify-content: space-around;
+   align-items: center;
+   list-style: none;
+   padding: 0;
 }
 
 nav {
- justify-self: end;
+   justify-self: end;
 }
 
 nav a {
- text-decoration: none;
- color: var(--primary-color);
- padding: 10px 20px;
- font-weight: bold;
+   text-decoration: none;
+   color: var(--primary-color);
+   padding: 10px 20px;
+   font-weight: bold;
+}
+
+/* Main container */
+
+main {
+   max-width: 1120px;
+   margin: 15px auto;
 }
 
 /* HERO SECTION */

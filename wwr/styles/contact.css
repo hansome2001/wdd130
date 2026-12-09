@@ -20,7 +20,8 @@ body {
 }
 
 
-/* header section*/
+/* Header */
+
 header {
  max-width: 1120px;
  margin: 0 auto;
@@ -52,6 +53,13 @@ nav a {
  color: var(--primary-color);
  padding: 10px 20px;
  font-weight: bold;
+}
+
+/* Main container */
+
+main {
+ max-width: 1120px;
+ margin: 15px auto;
 }
 
 /* Company Information */
@@ -146,7 +154,7 @@ nav a {
 }
 
 .form-item textarea {
- resize: vertical;
+ resize: center;
 }
 
 /* Message Purpose */
@@ -297,4 +305,5 @@ footer p {
   gap: 10px;
   text-align: center;
  }
+
 }
